@@ -1,8 +1,8 @@
 # Team Members
 
-**Dhruvil Gala** (Team Lead)
-**Thomas Cheng** (Secretary)
-**Ruben Basnet** (Customer Liason)
-**Dennis Yatsula** (Integration Liason)
-**Nadeem Farhat** (Wildcard)
-**Katie Muratov** (Project Manager)
+**Dhruvil Gala** (Team Lead) <br/>
+**Thomas Cheng** (Secretary) <br/>
+**Ruben Basnet** (Customer Liason) <br/>
+**Dennis Yatsula** (Integration Liason) <br/>
+**Nadeem Farhat** (Wildcard) <br/>
+**Katie Muratov** (Project Manager) <br/>
