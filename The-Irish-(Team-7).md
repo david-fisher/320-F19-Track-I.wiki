@@ -3,4 +3,4 @@
 **Anushree Jana** (Customer Liaison) <br/>
 **Yunfei Luo** (Integration Liaison) <br/>
 **Yi Cao** (Secretary) <br/>
-**Dongeun Shin** <br/>
+**Dongeun Shin** (Leprechaun)<br/>
