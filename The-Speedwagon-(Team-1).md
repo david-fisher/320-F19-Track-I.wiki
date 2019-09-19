@@ -1,6 +1,6 @@
 Jack Merullo (Team Leader)
 
-Evan Liu (Secretary)
+Evan Liu (Secretary) Mattressexual
 
 Julie Bosworth (Customer Liaison)
 
