@@ -1,0 +1,5 @@
+Sayed Shah (Team Leader)
+Joshua Read (Secretory)
+Spencer Kocot ( Integration Liaison )
+John Burns (Customer Liaison )
+Steven Qiu ( Wild Card )
