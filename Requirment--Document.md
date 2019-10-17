@@ -64,21 +64,25 @@ After a heavy rain night, Steven does not sure the sensors on Orchard is still w
 Researcher Kevin is working on the project of diagnosing the healthiness of the tree. He opens a browser, and direct to the orchard website. He logged in with his researcher account, where the account has all the authority that the accounts of public and growers have. 
 
 * View Research Breakthroughs and Data used for researching:
+
 Kevin firstly wants to see if there are any new research breakthroughs from other researchers. Kevin is attracted by a new post from the researchers working on another orchard. After reading that post, Kevin decides to keep working on his own project. 
 
-* Get Data from Hobo sensors
-Frontend: 
+* Get Data from Hobo sensors Frontend
+
 Kevin wants to check the temperature and humidity first. He navigate into data section, and see the map of orchard. Then he selects Ground temperature, air temperature, and humidity. Then he selects the time period of data he wants to get. The request is sent to the cloud. 
 
-* Backend & Hobo sensors:
+* Backend & Hobo sensors
+
 The cloud verify the authority of the account. The cloud collect required data from the data uploaded by the hobo sensors-which send data to the cloud every hour with measured data every 5 minutes. Then the cloud send the required data back to the frontend, and there is a download link shown on the webpage. Kevin download the data by clicking the link. 
 
 * Get images
+
 Then Kevin realized he needed the pictures of different areas of the orchard. He navigate into data section, and navigate to image section. The images are labeled with annotations, and the classes generate based on these annotations are displayed to the users. Kevin selects several annotations, include ”leafs”, “orchard view”, etc. Then he selects “get images”, and the request is sent to the backend. The cloud receive the request, and send the images with required annotations back to the front end after checking the authority of the account. Kevin then see the download link on the website with a button “preview”. Kevin download the images, and go back to the homepage. 
 Running the ML model
 Kevin wants to try ML section. So he navigate to the ML section. Then he upload these data into the ML model section, and click  “running exist models”. There is either some model available, or no model. Assume there are some models made and developed by some other researchers. There is a request sent to the cloud, and ask for running the model. The result will be sent back to the frontend, and Kevin will see a brief display of the result. Kevin click “logged out” and close the browser, then leave the computer. 
 
 * Using Mobile App
+
 Kevin then open his phone, and open the OrchardWatch app. He logged in, read the posts, and made the posts, as he did on the website. Kevin also take a glimpse to the brief view and summary of the data he just requested. Then he close the app, and leave the phone. 
 
 **Non Functional Requirements**
