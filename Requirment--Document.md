@@ -61,6 +61,7 @@ Steven uploads a leaf picture, but the result is "not sure", so he wants to spea
 After a heavy rain night, Steven does not sure the sensors on Orchard is still working, but it is still raining outside and he does not know how to check those sensors. Fortunately, he can see system status on OrchardWatch website. He logs in to the website. There is a link called “system status”, and Steven click that link. In the now page, there is a map showing each position of sensors and a small box showing color red or green. There is only one sensor shows color red. Steven click that sensor, a bigger box appear that said the sensor stopped running at 3 AM today and the system automatically send a message to tell researchers there was something wrong with the sensor.
 
 3. Researchers
+
 Researcher Kevin is working on the project of diagnosing the healthiness of the tree. He opens a browser, and direct to the orchard website. He logged in with his researcher account, where the account has all the authority that the accounts of public and growers have. 
 
 * View Research Breakthroughs and Data used for researching:
