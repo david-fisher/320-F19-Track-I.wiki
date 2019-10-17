@@ -32,6 +32,7 @@ Dominic wants to view the current research data for the Orchard. Dominic logs in
 Dominic wants to download the research data. Dominic logs in to his account and navigates to the “Research Info” page and searches for the data he is interested in. Upon searching, Dominic is shown the data in table format. However, Dominic wants to download the data so he can view it offline and maybe work on it on his own. To download the searched data, Dominic selects the “Download” button at the top right corner, above the data table. Upon selecting the “Download” button, an excel file is downloaded onto Dominic’s device that contains the searched data from the website. 
 
 * Visualize the table Data
+
 Dominic wants to visualize the data from the research data and view it in graph/chart form. To do so, Dominic logs in to his account. He then navigates to the “Research Data” page and searches for the data he wants to visualize. He then selects the “Visualize” button on the top right corner, above the table and next to the “Download” button. Upon selecting this “Visualization” button, Dominic is shown different graphs and charts based on his searched data (map view for different sensor readings, graph for temperatures, wind, etc.)  
 
 * Logout
