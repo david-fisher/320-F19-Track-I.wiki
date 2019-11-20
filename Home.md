@@ -4,9 +4,9 @@ Each team on the track should create a top-level page for their team here. Inclu
 
 ## Component Assignments
 
-Android Mobile App -- B3ANS
+Android Mobile App -- Wild Card
 
-Web UI -- The Fellas
+Web UI -- @some.
 
 All things cloud -- The Irish
 
