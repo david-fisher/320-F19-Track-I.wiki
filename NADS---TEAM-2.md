@@ -1,9 +1,9 @@
-Team Name - Naked Armadillo Death Squad (NADS)
+**Naked Armadillo Death Squad (NADS)**
 
-Goal - Cloud Support/Lambda Integration
+**Goal** - Cloud Support/Lambda Integration
 
-Alisa Kotliarova (Team Leader)
+Alisa Kotliarova _(Team Leader)_
 
-Kinsley Aikeins (Customer Liaison)
+Kinsley Aikeins _(Customer Liaison)_
 
-Sam Benet (Integration Liaison)
+Sam Benet _(Integration Liaison)_
