@@ -1,6 +1,6 @@
-Team Name - Naked Armadillo Death Squad (NADS for short (GO NADS))
+Team Name - Naked Armadillo Death Squad (NADS)
 
-Goal - Cloud Support
+Goal - Cloud Support/Lambda Integration
 
 Alisa Kotliarova (Team Leader)
 
