@@ -12,7 +12,6 @@ Sam Benet _(Integration Liaison)_
 
 AWS General Diagram
 ![AWS General Diagram](https://user-images.githubusercontent.com/22923437/77573244-c2337480-6ea6-11ea-9137-6a89b2aebc6c.gif)
-
 * The front end is hosted on AWS CloudFront.
 * The origin server for AWS CloudFront is hosted on AWS S3.
 * The front end will communicate with the back end using AWS API Gateway.  AWS API Gateway will provide endpoints that can be used to reach Lambda functions.
