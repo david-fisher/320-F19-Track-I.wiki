@@ -21,3 +21,9 @@ Sam Benet _(Integration Liaison)_
 * AWS RDS is where the database will live.  The database will store all other information, such as information about users and data from Hobonet.
 * AWS EC2 will be used to host ML components.
 * The client’s computer will be used as an SFTP server, which will receive data from HoboNet and send it to the backend through API Lambda.
+
+## HoboNet
+The existing method of streaming Hobolink data into the database with AWS Transfer was very costly, and unfortunately, the Transfer service as a whole is very costly.  We have worked on exploring different alternate options.  Below is a diagram of a cost analysis of other options we may have, along with a supplemental story to address this issue.  It appears that we will most likely be having an SFTP server running on the client’s computer as our solution.  Either way, we need a Lambda to take in this data, and so below the diagram is a diagram of the lambda along with the Hobonet-related table schemas.
+
+Local SFTP Server Story 
+Paul wants to cheapen the costs of transferring the data provided by the Onset Weather Stations System (HoboNet) into the cloud storage (S3 bucket). Previously using AWS Transfer we were paying for keeping the endpoint open while transferring nothing which exploded costs. Using a local server for the Secure File Transfer Protocol (SFTP) transfers we can manage more control over the endpoint and schedule transfers specific to our data inflow. Adding in the server, it will serve as the first point of contact for the Hobodata and then will transfer it into an S3 bucket using a Lambda function to upload. The Lambda will be written to automatically read from a local server machine hosted on the UMass campus and then store data in the Hobodata folder in the S3.
