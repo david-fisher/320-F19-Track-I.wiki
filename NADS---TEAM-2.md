@@ -30,3 +30,4 @@ Paul wants to cheapen the costs of transferring the data provided by the Onset W
 
 
 ### Hobonet Lambda Diagram
+![Hobonet Lambda Diagram](https://user-images.githubusercontent.com/22923437/77578834-a6809c00-6eaf-11ea-970c-b2f3f1e344b6.gif)
